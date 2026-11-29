@@ -213,7 +213,7 @@ void SID::voiceSync(bool sync)
 
     for (int i = 0; i < 3; i++)
     {
-        WaveformGenerator* const wave = voice[i].wave();
+        WaveformGenerator const* wave = voice[i].wave();
         const unsigned int freq = wave->readFreq();
 
         if (wave->readTest() || freq == 0 || !voice[i].wave()->readFollowingVoiceSync())
