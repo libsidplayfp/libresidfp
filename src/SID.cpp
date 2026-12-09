@@ -337,6 +337,8 @@ void SID::reset()
         resampler->reset();
     }
 
+    m_noise.reset();
+
     busValue = 0;
     busValueTtl = 0;
     voiceSync(false);

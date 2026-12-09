@@ -46,6 +46,8 @@ public:
         m_middle = level ? 1 << (level - 1) : 0;
     }
 
+    void reset() { m_hpnoise = 0; }
+
     inline int32_t output() const
     {
         // white noise
