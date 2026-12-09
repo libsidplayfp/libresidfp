@@ -1,3 +1,8 @@
+1.3.1 2026-12-xx
+* Fixed noise level zero
+
+
+
 1.3.0 2026-11-13
 * Allow choosing 330pF caps on the 6581 for brighter "Galway sounding" filter (#50)
 * Allow setting strong 6581 saw+pulse (#11) (#57)
