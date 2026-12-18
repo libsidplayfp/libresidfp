@@ -216,12 +216,16 @@ inline bool do_writeback(uint8_t waveform_old, uint8_t waveform_new, bool is6581
         // noise_writeback_check_E_to_9_old
         return false;
     }
+#if 0
     if (waveform_old == 0xc)
     {
         // fixes
         // noise_writeback_check_C_to_A_new
+        // breaks
+        // noise_writeback_check_C_to_F_new
         return false;
     }
+#endif
     if (waveform_new == 0xc)
     {
         // fixes
