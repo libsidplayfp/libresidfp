@@ -1,5 +1,6 @@
-1.3.1 2026-12-xx
+1.3.1 2026-12-25
 * Fixed noise level zero
+* Reset noise generator
 
 
 
