@@ -24,9 +24,6 @@
 
 #include "SID.h"
 
-#include <algorithm>
-#include <limits>
-
 #include "array.h"
 #include "Dac.h"
 #include "Filter6581.h"
@@ -35,6 +32,9 @@
 #include "resample/TwoPassSincResampler.h"
 #include "resample/ZeroOrderResampler.h"
 #include "resample/PassThrough.h"
+
+#include <algorithm>
+#include <limits>
 
 namespace reSIDfp
 {
