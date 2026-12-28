@@ -50,11 +50,7 @@ TEST(TestClockShiftRegister)
     generator.reset();
 
     generator.shift_register = 0x35555e;
-    // shift phase 1
-    generator.test_or_reset = false;
-    generator.shift_latch = generator.shift_register;
-    // shift phase 2
-    generator.shift_phase2(0, 0);
+    generator.clock_shift_register(0);
 
     CHECK_EQUAL(0x9e0u, generator.noise_output);
 }

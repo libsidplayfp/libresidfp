@@ -41,7 +41,6 @@ int State::saveState(SID &s, char* buffer, int size)
         WaveformGenerator const* wave = s.voice[i].wave();
         state.pw[i] = wave->pw;
         state.shift_register[i] = wave->shift_register;
-        state.shift_latch[i] = wave->shift_latch;
         state.ring_msb_mask[i] = wave->ring_msb_mask;
         state.no_noise[i] = wave->no_noise;
         state.noise_output[i] = wave->noise_output;
@@ -59,7 +58,6 @@ int State::saveState(SID &s, char* buffer, int size)
         state.waveform[i] = wave->waveform;
         state.test[i] = wave->test;
         state.sync[i] = wave->sync;
-        state.test_or_reset[i] = wave->test_or_reset;
         state.msb_rising[i] = wave->msb_rising;
         state.strongPS[i] = wave->strongPS;
         state.msb_pulldown[i] = wave->msb_pulldown;
@@ -265,7 +263,6 @@ void State::restoreState(SID &s, char* buffer, int size)
         WaveformGenerator* const wave = s.voice[i].wave();
         wave->pw = state.pw[i];
         wave->shift_register = state.shift_register[i];
-        wave->shift_latch = state.shift_latch[i];
         wave->ring_msb_mask = state.ring_msb_mask[i];
         wave->no_noise = state.no_noise[i];
         wave->noise_output = state.noise_output[i];
@@ -283,7 +280,6 @@ void State::restoreState(SID &s, char* buffer, int size)
         wave->waveform = state.waveform[i];
         wave->test = state.test[i];
         wave->sync = state.sync[i];
-        wave->test_or_reset = state.test_or_reset[i];
         wave->msb_rising = state.msb_rising[i];
         wave->strongPS = state.strongPS[i];
         wave->msb_pulldown = state.msb_pulldown[i];

@@ -75,7 +75,6 @@ private:
     // Waveform
     uint32_t pw[3];
     uint32_t shift_register[3];
-    uint32_t shift_latch[3];
     uint32_t ring_msb_mask[3];
     uint32_t no_noise[3];
     uint32_t noise_output[3];
@@ -92,7 +91,6 @@ private:
     unsigned int floating_output_ttl[3];
     bool test[3];
     bool sync[3];
-    bool test_or_reset[3];
     bool msb_rising[3];
     bool strongPS[3];
     bool msb_pulldown[3];
